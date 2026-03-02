@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>FOODDERI | Authentic Japanese Delicacies</title>
+    <link rel="stylesheet" href="style.css">
+</head> 
+
+<body>
+
+    <div class="vertical-line-text">
+        <span>マニラの味</span>
+    </div>
+
+    <header class="navbar">
+       <div class="container nav-container flex">
+           <a href="#" class="logo flex">
+               <div class="logo-symbol">食</div> 
+               <div class="logo-text">
+                   <span class="brand">FOODDERI</span>
+               </div>
+           </a>
+           <nav class="flex"> 
+            <a href="#home">Home</a>    
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>    
+            <a href="#contact">Contact</a>        
+           </nav>
+       </div>
+    </header>    
+
+    <div class="hero-wrapper" id="home">
+        <div class="hero-header">
+            <span class="location-tag">CEBU CITY • PHILIPPINES</span>
+            <h1>FOODDERI</h1>
+            <div class="ink-line"></div>
+            <h4>Every dish tells a story — one of respect for ingredients, dedication to detail, and love for Japanese culinary artistry.</h4>
+        </div>
+        
+        <div class="hero-image-container">
+            <img src="https://rimage.savorjapan.com/svj/image/discover_oishii_japan/1231/article_116560_w640z.jpg" alt="Japanese Dining Interior">
+        </div>
+    </div>  
+
+    <div class="container main-container">
+        
+        <div id="AboutUs">
+            <div class="foodderi-watermark">伝統</div>
+            <div id="about"></div>
+            <h2>About Us</h2>
+            <p>Welcome to FOODDERI, where tradition meets modern taste. Nestled in the spirit of Japan, FOODDERI celebrates the art of simplicity, freshness, and harmony in every dish. Our chefs use only the finest ingredients sourced from local and Japanese suppliers to ensure authenticity and quality.</p>
+            <div class="missionvision">
+                <div class="hanko"><h4 style="color: lightcoral;">使命とビジョン</h4></div>
+                <span>To bring authentic Japanese flavors to every table.</span>
+            </div>
+        </div>
+
+        <div id="Specialties">
+            <div class="specialties-inner" id="menu">
+                <h2>Our Specialties</h2>
+                
+                <div class="gallery">
+                    <div class="item">
+                        <div class="img-frame">
+                            <img src="https://static.japan-food.guide/uploads/article/cover_image/000/000/008/b339d4e16aa685abd60e9e2968d8b319f5e69139bddecdac7e6a3db3868293ad/eye_catch_ramen.jpg?1759897938">
+                        </div>
+                        <div class="item-info">
+                            <span>Ramen</span>
+                            <small>Tonkotsu • ₱580</small>
+                        </div>
+                    </div>
+
+                    <div class="item">
+                        <div class="img-frame">
+                            <img src="https://www.shoreexcursions.asia/wp-content/uploads/2018/08/Get-to-Know-about-Sushi-%E2%80%93-Japanese-Traditional-Dish.jpg">
+                        </div>
+                        <div class="item-info">
+                            <span>Sushi</span>
+                            <small>Omakase • ₱2,500</small>
+                        </div>
+                    </div>
+
+                    <div class="item">
+                        <div class="img-frame">
+                            <img src="https://cookingwithdog.com/wp-content/uploads/2023/05/tojinai-katsudon-41.jpg">
+                        </div>
+                        <div class="item-info">
+                            <span>Katsudon</span>
+                            <small>Kurobuta • ₱650</small>
+                        </div>
+                    </div>
+                </div> 
+                
+             
+                <label for="menu-toggle" class="view-menu-btn">View Full Menu</label>
+            </div>
+        </div> 
+    </div>
+
+    <!-- PARA SA MENU -->
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox-trigger">
+
+    <div class="full-menu-modal">
+        <label for="menu-toggle" class="modal-backdrop"></label>
+        
+        <div class="modal-paper">
+            <label for="menu-toggle" class="close-icon">&times;</label>
+            
+            <div class="modal-header">
+                <div class="foodderi-bg">献立</div>
+                <h2>FOODDERI Menu</h2>
+                <p>Authentic Japanese Selection</p>
+            </div>
+
+            <div class="menu-scroll-container">
+                
+                <h3 class="menu-cat-title">Zensai <span>(Appetizers)</span></h3>
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <img src="https://images.food52.com/bq-2LKPj6w5qyn8z3iFF3vCb8T0=/5167ce82-64ab-4fae-ac64-f9fd287a593b--food52_04-24-12-2277.jpg?w=1920&q=75">    
+                        <div class="card-text">
+                            <div class="card-header">
+                                <h4>Gyoza</h4>
+                                <span class="price">₱320</span>
+                            </div>
+                            <p>Pan-seared dumplings with beef.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL2dxHY1g7ZCWUyUBzxz0JUBbGlaREtBQtPA&s">
+                        <div class="card-text">
+                            <div class="card-header">
+                                <h4>Osaka Takoyaki</h4>
+                                <span class="price">₱280</span>
+                            </div>
+                            <p>Octopus balls with bonito flakes.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <img src="https://www.justonecookbook.com/wp-content/uploads/2022/06/Agedashi-Tofu-8416-I-2.jpg">
+                        <div class="card-text">
+                            <div class="card-header">
+                                <h4>Agedashi Tofu</h4>
+                                <span class="price">₱240</span>
+                            </div>
+                            <p>Deep-fried tofu in dashi broth.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="menu-cat-title">Shusoku <span>(Mains)</span></h3>
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <img src="https://static.japan-food.guide/uploads/article/cover_image/000/000/008/b339d4e16aa685abd60e9e2968d8b319f5e69139bddecdac7e6a3db3868293ad/eye_catch_ramen.jpg?1759897938">
+                        <div class="card-text">
+                            <div class="card-header">
+                                <h4>Tonkotsu Ramen</h4>
+                                <span class="price">₱580</span>
+                            </div>
+                            <p>Rich pork broth with chashu.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="https://www.shoreexcursions.asia/wp-content/uploads/2018/08/Get-to-Know-about-Sushi-%E2%80%93-Japanese-Traditional-Dish.jpg">
+                        <div class="card-text">
+                            <div class="card-header">
+                                <h4>Sushi Omakase</h4>
+                                <span class="price">₱2,500</span>
+                            </div>
+                            <p>Chef's selection of fresh nigiri.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="https://cookingwithdog.com/wp-content/uploads/2023/05/tojinai-katsudon-41.jpg">
+                        <div class="card-text">
+                            <div class="card-header">
+                                <h4>Kurobuta Katsudon</h4>
+                                <span class="price">₱650</span>
+                            </div>
+                            <p>Breaded pork cutlet rice bowl.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="https://cdn.shopify.com/s/files/1/0353/5621/files/Dragon_Rolls_1024x1024.jpg?v=1627460696">
+                        <div class="card-text">
+                            <div class="card-header">
+                                <h4>Dragon Roll</h4>
+                                <span class="price">₱450</span>
+                            </div>
+                            <p>Shrimp tempura, eel, avocado.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="menu-cat-title">Kanmi <span>(Dessert)</span></h3>
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <img src="https://fullofplants.com/wp-content/uploads/2025/09/vegan-matcha-tiramisu-with-matcha-sponge-cake-thumb.jpg">
+                        <div class="card-text">
+                            <div class="card-header">
+                                <h4>Matcha Tiramisu</h4>
+                                <span class="price">₱220</span>
+                            </div>
+                            <p>Kyoto matcha & mascarpone.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="col">
+                <h3>Location</h3>
+                <p>I.T Park<br>Cebu City, Cebu</p>
+            </div>
+            <div class="col">
+                <h3>Hours</h3>
+                <p>11:00 AM — 10:00 PM<br>Closed Mondays</p>
+            </div>
+            <div class="col">
+                <h3>Contact</h3>
+                <p>+63 917 123 4567<br>foodderi@foodderi.ph</p>
+            </div>
+        </div>
+        <div class="copyright">
+            FOODDERI &copy; 2025
+        </div>
+    </footer>
+
+</body>
+</html>
